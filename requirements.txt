@@ -1,0 +1,16 @@
+easyocr
+opencv-python
+pillow
+numpy
+pandas
+scikit-learn
+transformers
+sentence-transformers
+faiss-cpu
+fastapi
+uvicorn
+streamlit
+python-multipart
+pydantic
+pymupdf
+google-genai

@@ -1,0 +1,9 @@
+venv/
+.gemini/
+__pycache__/
+*.pyc
+data/
+sample_report.jpg
+sample_report.pdf
+.env
+.streamlit/
